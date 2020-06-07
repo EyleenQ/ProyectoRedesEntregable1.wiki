@@ -1,0 +1,1 @@
+Como administrador quiero ingresar datos de una persona para registrar nuevos usuarios.
