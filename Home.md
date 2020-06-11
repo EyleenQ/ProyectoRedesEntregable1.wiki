@@ -1,3 +1,7 @@
+Estudiantes:
+Steven Vargas B78013
+Eyleen Quiros B76084
+
 Descripción del Proyecto
 
 En este trabajo se elaboro un servidor FTP con la capacidad de registrar nuevos usuarios y crearles una carpeta propia, también permite a aquellos usuarios que ya se encuentran registrados, tener acceso a la carpeta y a sus los archivos que se encuentran guardados, así como almacenar nuevos archivos en su carpeta asociada y enviarle al si solicita un archivo especifico.
