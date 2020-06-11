@@ -2,6 +2,7 @@
 
 Software Requerido
 JAVA 1.8.0 -Versión IDE de Java
+JDK Java 8 - Version del JDK
 NetBeans 8.2 - Versión del IDE
 
 Como Administrador:
@@ -42,10 +43,12 @@ Se busca la carpeta donde se quiere guardar el archivo y selecciona el botón de
 Software Requerido
 Para el cliente
 JAVA 1.8.0 -Versión IDE de Java
+JDK Java 8 - Version del JDK
 NetBeans 8.2 - Versión del IDE
 
 Para el server
 JAVA 1.8.0 -Versión IDE de Java
+JDK Java 8 - Version del JDK
 NetBeans 8.2 - Versión del IDE
 MySQL Workbench 8.0 - Versión de la base de datos
 
