@@ -13,6 +13,13 @@ Elaborar un servidor FTP que permita la conexión de clientes para guardar y env
 Elaborar un cliente FTP con acceso al servidor para enviar y obtener archivos.
 
 Referencias
-https://www.baeldung.com/a-guide-to-java-sockets
-https://www.dropbox.com/s/ch9e3umx0sv9swi/workspace-finals.zip?dl=0&file_subpath=%2FFTP
-https://www.campusmvp.es/recursos/post/java-como-listar-filtrar-y-obtener-informacion-de-carpetas-y-archivos.aspx
+
+Para manejo de sockets en cliente y servidor: https://www.baeldung.com/a-guide-to-java-sockets
+
+Para transferencia de archivos por sockets: https://www.dropbox.com/s/ch9e3umx0sv9swi/workspace-finals.zip?dl=0&file_subpath=%2FFTP
+
+Para acceso a las carpetas ubicadas en el servidor: https://www.campusmvp.es/recursos/post/java-como-listar-filtrar-y-obtener-informacion-de-carpetas-y-archivos.aspx
+
+Para el "filechooser" que permite seleccionar el directorio donde se va a guardar el archivo: https://www.rgagnon.com/javadetails/java-0370.html
+
+Para conectar y accesar a la base de datos: proyectos previos propios
