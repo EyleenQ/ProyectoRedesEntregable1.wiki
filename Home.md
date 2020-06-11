@@ -1,2 +1,9 @@
 Descripción del Proyecto
+
+En este trabajo se elaboro un servidor FTP con la capacidad de registrar nuevos usuarios y crearles una carpeta propia, también permite a aquellos usuarios que ya se encuentran registrados, tener acceso a la carpeta y a sus los archivos que se encuentran guardados, así como almacenar nuevos archivos en su carpeta asociada y enviarle al si solicita un archivo especifico.
+También se cuenta con un cliente FTP, que se permite conectarse conectarse al servidor ingresando sus credenciales, registradas por el administrador, el cliente tiene acceso a su carpeta asociada, puede enviar nuevo archivos y obtener los que ya se encuentran guardados.
+
 Objetivos
+
+Elaborar un servidor FTP que permita la conexión de clientes para guardar y enviar sus archivos
+Elaborar un cliente FTP con acceso al servidor para enviar y obtener archivos.
