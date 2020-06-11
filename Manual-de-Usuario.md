@@ -33,10 +33,7 @@ Luego selecciona el botón de "Descargar", se desplegara las carpetas locales
 Se busca la carpeta donde se quiere guardar el archivo y selecciona el botón de "Save"
 
 
-Punto de vista técnico(como programador ocupo los detalles para modificar)
-
-Lenguaje de programación - JAVA
-Servidor de Base de Datos - MySql 
+Manual de usuario técnico
 
 Clases
 -Usuario (String nombreUsuario, String contrasenna)
