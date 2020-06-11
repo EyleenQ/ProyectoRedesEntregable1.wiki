@@ -23,3 +23,5 @@ Para acceso a las carpetas ubicadas en el servidor: https://www.campusmvp.es/rec
 Para el "filechooser" que permite seleccionar el directorio donde se va a guardar el archivo: https://www.rgagnon.com/javadetails/java-0370.html
 
 Para conectar y accesar a la base de datos: proyectos previos propios
+
+Para el uso del JTree que permite mostrar los archivos presentes del lado del servidor https://docs.oracle.com/javase/tutorial/uiswing/components/tree.html
