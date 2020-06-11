@@ -11,3 +11,7 @@ Objetivos
 
 Elaborar un servidor FTP que permita la conexión de clientes para guardar y enviar sus archivos
 Elaborar un cliente FTP con acceso al servidor para enviar y obtener archivos.
+
+Referencias
+https://www.baeldung.com/a-guide-to-java-sockets
+https://www.dropbox.com/s/ch9e3umx0sv9swi/workspace-finals.zip?dl=0&file_subpath=%2FFTP
