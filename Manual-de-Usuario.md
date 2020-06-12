@@ -37,12 +37,22 @@ Para guardar un archivo en la carpeta del servidor asociada al nombre de usuario
 Posteriormente buscar en la sección de archivos locales, el archivo que quiere enviar.
 Una vez seleccionado selecciona el botón de "Enviar".
 
+![Envio de archivos locales al servidor](https://github.com/EyleenQ/ProyectoRedesEntregable1/blob/master/FTP3.JPG)
+
 3.Recibe archivos ubicados en su carpeta desde el servidor
 
 Cuando se inicio sesión y se muestran los archivos ubicados en el servidor.
-Se posiciona sobre el archivo que quiere obtener y le da clic.
+Se posiciona sobre el archivo que quiere obtener y le da click.
 Luego selecciona el botón de "Descargar", se desplegara las carpetas locales.
 Se busca la carpeta donde se quiere guardar el archivo y selecciona el botón de "Save".
+
+Seleccion del archivo a descargar:
+
+![Archivos remotos](https://github.com/EyleenQ/ProyectoRedesEntregable1/blob/master/FTP4.JPG)
+
+Seleccion de carpeta destino para almacenar el archivo descargado:
+
+![Directorio destino](https://github.com/EyleenQ/ProyectoRedesEntregable1/blob/master/FTP5.JPG)
 
 
 # Manual de usuario técnico
