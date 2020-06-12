@@ -59,10 +59,17 @@ Clonar Proyecto
 Utilizando la información previa, se instalan las herramientas. Una vez están listas se puede clonar el repositorio.
 
 Abrir NetBeans ir a Team->Git->Clone
+
+![Pasos para clonar](Clonar.png)
+
 En el campo que dice Url del repositorio se ingresa https://github.com/EyleenQ/ProyectoRedesEntregable1.git	
 En los campo para usuario y clave se ingresar las credenciales correctas.
+
+![Ingreso de credenciales y repositorio](clon.PNG)
+
 Después dar clic al botón de siguiente y se debe seleccionar la casilla que dice master.
 
+![Selección del master](master.PNG)
 
 Instalar Proyecto
 
@@ -71,7 +78,9 @@ Abrir el proyecto que desea ejecutar(FTPServer o FTPCliente)
 Buscar la raíz del proyecto y posicionarse sobre esta, específicamente sobre el nombre
 Revisar que tenga los requerimientos asociados mencionados.
 Colocarse en la raíz del proyecto.
-Seleccionar clic derecho sobre el proyecto>Run.
+Seleccionar click derecho sobre el proyecto>Run.
+
+![Imagen ejecutar con Run](Run.png)
 
 
 Setup Base de datos
