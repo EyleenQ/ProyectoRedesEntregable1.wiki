@@ -29,6 +29,8 @@ Se le mostrara un resultado con el resultado
 De haber algún fallo, se le mostrara que no se pudo iniciar sesión
 Si la información es correcta, se le mostrara el éxito del inicio de sesión en la sección de archivos en el servidor, se le mostraran los archivos asociados a el nombre de usuario, ubicados en el servidor.
 
+![Login](https://github.com/EyleenQ/ProyectoRedesEntregable1/blob/master/FTP2.JPG)
+
 2.Ingresa archivos en su carpeta ubicada en el servidor
 
 Para guardar un archivo en la carpeta del servidor asociada al nombre de usuario, deberá iniciar sesión.
