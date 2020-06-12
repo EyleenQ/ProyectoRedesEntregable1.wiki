@@ -1,15 +1,17 @@
 # Manual de Usuario
 
 Software Requerido
-JAVA 1.8.0 -Versión IDE de Java
-JDK Java 8 - Version del JDK
-NetBeans 8.2 - Versión del IDE
+
+* JAVA 1.8.0 -Versión IDE de Java
+* JDK Java 8 - Version del JDK
+* NetBeans 8.2 - Versión del IDE
 
 Como Administrador:
 
 La vista cuenta con dos secciones para ingresar datos y un botón.
-1.El nombre de usuario
-2.La contraseña
+
+1. El nombre de usuario
+1. La contraseña
 
 ![Imagen donde se registra usuario](https://github.com/EyleenQ/ProyectoRedesEntregable1/blob/master/Registrar%20usuario.PNG)
 
@@ -58,59 +60,66 @@ Seleccion de carpeta destino para almacenar el archivo descargado:
 # Manual de usuario técnico
 
 Software Requerido
+
 Para el cliente
-JAVA 1.8.0 -Versión IDE de Java
-JDK Java 8 - Version del JDK
-NetBeans 8.2 - Versión del IDE
+
+* JAVA 1.8.0 -Versión IDE de Java
+* JDK Java 8 - Version del JDK
+* NetBeans 8.2 - Versión del IDE
 
 Para el server
-JAVA 1.8.0 -Versión IDE de Java
-JDK Java 8 - Version del JDK
-NetBeans 8.2 - Versión del IDE
-MySQL Workbench 8.0 - Versión de la base de datos
+
+* JAVA 1.8.0 -Versión IDE de Java
+* JDK Java 8 - Version del JDK
+* NetBeans 8.2 - Versión del IDE
+* MySQL Workbench 8.0 - Versión de la base de datos
 
 Clonar Proyecto
+
 Utilizando la información previa, se instalan las herramientas. Una vez están listas se puede clonar el repositorio.
 
-Abrir NetBeans ir a Team->Git->Clone
+1. Abrir NetBeans ir a Team->Git->Clone
 
 ![Pasos para clonar](https://github.com/EyleenQ/ProyectoRedesEntregable1/blob/master/Clonar.png)
 
-En el campo que dice Url del repositorio se ingresa https://github.com/EyleenQ/ProyectoRedesEntregable1.git	
-En los campo para usuario y clave se ingresar las credenciales correctas.
+2. En el campo que dice Url del repositorio se ingresa https://github.com/EyleenQ/ProyectoRedesEntregable1.git	
+
+3. En los campo para usuario y clave se ingresar las credenciales correctas.
 
 ![Ingreso de credenciales y repositorio](https://github.com/EyleenQ/ProyectoRedesEntregable1/blob/master/clon.PNG)
 
-Después dar clic al botón de siguiente y se debe seleccionar la casilla que dice master.
+4. Después dar clic al botón de siguiente y se debe seleccionar la casilla que dice master.
 
 ![Selección del master](https://github.com/EyleenQ/ProyectoRedesEntregable1/blob/master/master.PNG)
 
 Instalar Proyecto
 
-Una vez se tenga el proyecto clonado en NetBeans se debe hacer lo siguiente:
-Abrir el proyecto que desea ejecutar(FTPServer o FTPCliente)
-Buscar la raíz del proyecto y posicionarse sobre esta, específicamente sobre el nombre
-Revisar que tenga los requerimientos asociados mencionados.
-Colocarse en la raíz del proyecto.
-Seleccionar click derecho sobre el proyecto>Build.
+* Una vez se tenga el proyecto clonado en NetBeans se debe hacer lo siguiente:
+* Abrir el proyecto que desea ejecutar(FTPServer o FTPCliente)
+* Buscar la raíz del proyecto y posicionarse sobre esta, específicamente sobre el nombre
+* Revisar que tenga los requerimientos asociados mencionados.
+* Colocarse en la raíz del proyecto.
+* Seleccionar click derecho sobre el proyecto>Build.
 
 ![Imagen ejecutar con Build](https://github.com/EyleenQ/ProyectoRedesEntregable1/blob/master/Run.png)
 
 
 Setup Base de datos
 
-Abrir MySQL Workbench 8.0
-Selecciona la opción de agregar nueva conexión.
-Ingresar las credenciales que se encuentran guardadas en el proyecto, para obtenerlas:
-	Abrir el proyecto>Source Packages>ConexionBaseDatos>ConexionSQL
-Una vez conectado busca la base de datos nombrada en el proyecto, ubicados en la misma sección mencionada.
-
+* Abrir MySQL Workbench 8.0
+* Selecciona la opción de agregar nueva conexión.
+* Ingresar las credenciales que se encuentran guardadas en el proyecto, para obtenerlas:
+ 	Abrir el proyecto>Source Packages>ConexionBaseDatos>ConexionSQL
+* Una vez conectado busca la base de datos nombrada en el proyecto, ubicados en la misma sección mencionada.
 
 Ejecutar Aplicación
 
 Cuando todos los requerimientos estén instalados y listos, se podrá ejecutar la aplicación siguiendo los siguientes pasos: 
+
 1. Abrir NetBeans 8.2
-2.Clic derecho sobre el proyecto que fue anteriormente descargado
+
+2. Clic derecho sobre el proyecto que fue anteriormente descargado
+
 3. Seleccionar el botón de Run
 
 ![Imagen ejecutar con Run](https://github.com/EyleenQ/ProyectoRedesEntregable1/blob/master/Run.png)
