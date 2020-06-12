@@ -74,16 +74,16 @@ Utilizando la información previa, se instalan las herramientas. Una vez están 
 
 Abrir NetBeans ir a Team->Git->Clone
 
-![Pasos para clonar](Clonar.png)
+![Pasos para clonar](https://github.com/EyleenQ/ProyectoRedesEntregable1/blob/master/Clonar.png)
 
 En el campo que dice Url del repositorio se ingresa https://github.com/EyleenQ/ProyectoRedesEntregable1.git	
 En los campo para usuario y clave se ingresar las credenciales correctas.
 
-![Ingreso de credenciales y repositorio](clon.PNG)
+![Ingreso de credenciales y repositorio](https://github.com/EyleenQ/ProyectoRedesEntregable1/blob/master/clon.PNG)
 
 Después dar clic al botón de siguiente y se debe seleccionar la casilla que dice master.
 
-![Selección del master](master.PNG)
+![Selección del master](https://github.com/EyleenQ/ProyectoRedesEntregable1/blob/master/master.PNG)
 
 Instalar Proyecto
 
@@ -94,7 +94,7 @@ Revisar que tenga los requerimientos asociados mencionados.
 Colocarse en la raíz del proyecto.
 Seleccionar click derecho sobre el proyecto>Build.
 
-![Imagen ejecutar con Build](Run.png)
+![Imagen ejecutar con Build](https://github.com/EyleenQ/ProyectoRedesEntregable1/blob/master/Run.png)
 
 
 Setup Base de datos
@@ -113,7 +113,7 @@ Cuando todos los requerimientos estén instalados y listos, se podrá ejecutar l
 2.Clic derecho sobre el proyecto que fue anteriormente descargado
 3. Seleccionar el botón de Run
 
-![Imagen ejecutar con Run](Run.png)
+![Imagen ejecutar con Run](https://github.com/EyleenQ/ProyectoRedesEntregable1/blob/master/Run.png)
 
 Resultados
 
