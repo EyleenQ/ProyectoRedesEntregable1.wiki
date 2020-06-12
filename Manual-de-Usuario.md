@@ -11,7 +11,7 @@ La vista cuenta con dos secciones para ingresar datos y un botón.
 1.El nombre de usuario
 2.La contraseña
 
-![Imagen donde se registra usuario](Registrar usuario.PNG)
+![Imagen donde se registra usuario](https://github.com/EyleenQ/ProyectoRedesEntregable1/blob/master/Registrar usuario.PNG)
 
 Una vez ingresado los datos selecciona el botón para registrar al nuevo usuario.
 
