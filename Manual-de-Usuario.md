@@ -80,9 +80,9 @@ Abrir el proyecto que desea ejecutar(FTPServer o FTPCliente)
 Buscar la raíz del proyecto y posicionarse sobre esta, específicamente sobre el nombre
 Revisar que tenga los requerimientos asociados mencionados.
 Colocarse en la raíz del proyecto.
-Seleccionar click derecho sobre el proyecto>Run.
+Seleccionar click derecho sobre el proyecto>Build.
 
-![Imagen ejecutar con Run](Run.png)
+![Imagen ejecutar con Build](Run.png)
 
 
 Setup Base de datos
@@ -100,6 +100,8 @@ Cuando todos los requerimientos estén instalados y listos, se podrá ejecutar l
 1. Abrir NetBeans 8.2
 2.Clic derecho sobre el proyecto que fue anteriormente descargado
 3. Seleccionar el botón de Run
+
+![Imagen ejecutar con Run](Run.png)
 
 Resultados
 
